@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="DomainModel/DomainModel.csproj" />
+  <Project Path="Interfaces/Interfaces.csproj" />
+  <Project Path="ispu-hotel-new.csproj" />
+</Solution>

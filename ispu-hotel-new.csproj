@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>ispu_hotel_new</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="BLL\BLL.csproj" />
+    <ProjectReference Include="DAL\DAL.csproj" />   
+    <ProjectReference Include="Interfaces\Interfaces.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="BLL\**\*.cs" />
+    <Compile Remove="DAL\**\*.cs" />
+    <Compile Remove="DomainModel\**\*.cs" />
+    <Compile Remove="Interfaces\**\*.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,62 @@
+<Window x:Class="ispu_hotel_new.Views.BookingEditDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Бронь" Height="620" Width="480"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,12">
+            <TextBlock Text="Клиент" Margin="0,0,0,6"/>
+            <TextBox x:Name="CustomerTextBox" Height="28"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,12">
+            <TextBlock Text="Номер клиента" Margin="0,0,0,6"/>
+            <TextBox x:Name="PhoneTextBox" Height="28"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Margin="0,0,0,12">
+            <TextBlock Text="Статус" Margin="0,0,0,6"/>
+            <ComboBox x:Name="StatusComboBox"
+                      Height="28"
+                      DisplayMemberPath="Name"
+                      SelectedValuePath="id"/>
+        </StackPanel>
+
+        <Grid Grid.Row="3" Margin="0,0,0,12">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition Width="12"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <StackPanel>
+                <TextBlock Text="Дата заезда" Margin="0,0,0,6"/>
+                <DatePicker x:Name="CheckInDatePicker"/>
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+                <TextBlock Text="Дата выезда" Margin="0,0,0,6"/>
+                <DatePicker x:Name="CheckOutDatePicker"/>
+            </StackPanel>
+        </Grid>
+
+        <TextBlock Grid.Row="4" Text="Номера" Margin="0,0,0,6"/>
+        <ListBox x:Name="RoomsListBox"
+                 Grid.Row="5"
+                 DisplayMemberPath="name"
+                 SelectionMode="Multiple"/>
+
+        <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="OK" Width="90" Margin="0,0,8,0" IsDefault="True" Click="Ok_Click"/>
+            <Button Content="Отмена" Width="90" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
